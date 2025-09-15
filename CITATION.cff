@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Effects of Automation on Mexican Automotive Employment: 2013-2022"
+version: "1.0.0"
+doi: "https://doi.org/10.1007/s41027-024-00505-5" 
+date-released: "2025-09-15"
+
+authors:
+  - family-names: "Marquez Stone"
+    given-names: "Vladimir"
+    orcid: "https://orcid.org/0009-0001-1187-6580" 
+
+abstract: >
+  This repository contains data cleaning scripts, R Markdown analysis, 
+  and reproducible code.
+
+repository-code: "https://github.com/Vladimir-Marquez/fixedeffects-article"
+license: "MIT"     
+type: "software"
+
+keywords:
+  - economics
+  - panel data
+  - automation
+  - labor markets
+  - Mexican automotive industry
